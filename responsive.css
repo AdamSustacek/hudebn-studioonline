@@ -1,0 +1,21 @@
+/* ==========================================================================
+   css/responsive.css – úpravy pro menší okna
+   ========================================================================== */
+
+@media (max-width: 1200px) {
+  .mini-slider .slider { width: 70px; }
+  .spectrum { display: none; }
+}
+
+@media (max-width: 980px) {
+  .brand { display: none; }
+  .time-display { min-width: 150px; font-size: 15px; }
+  .slider.zoom { width: 90px; }
+  .insp-field .slider { width: 100px; }
+}
+
+@media (max-width: 760px) {
+  .btn { padding: 6px 9px; }
+  .master { width: 100%; }
+  .insp-field.name .text-input { width: 150px; }
+}
