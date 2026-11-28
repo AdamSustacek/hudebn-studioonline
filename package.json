@@ -1,0 +1,30 @@
+{
+  "name": "hudebni-studio",
+  "version": "1.0.0",
+  "description": "Hudební studio – vícestopý editor hudby s timeline (střih, basy, export MP3/WAV)",
+  "main": "electron-main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "author": "Adam",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "cz.adam.hudebnistudio",
+    "productName": "Hudební studio",
+    "files": [
+      "index.html",
+      "electron-main.js",
+      "css/**",
+      "js/**",
+      "assets/**"
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
